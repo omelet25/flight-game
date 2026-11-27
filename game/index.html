@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valley Circuit — a low-and-slow flight rally</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #0a1016; overflow: hidden; }
+  #game { display: block; width: 100vw; height: 100vh; cursor: crosshair; }
+  #fallback {
+    position: fixed; inset: auto 0 10px 0; text-align: center;
+    color: #cfe0ec; font: 14px system-ui, sans-serif; pointer-events: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="fallback">Valley Circuit needs a desktop browser with JavaScript and Canvas 2D.</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
